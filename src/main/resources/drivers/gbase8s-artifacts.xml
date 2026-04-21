@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artifacts>
+  <artifact id="gbase8s" name="GBase 8s JDBC Driver">
+    <version version="3.6.3.33">
+      <!--      <item type="maven" url="com.gbasedbt:jdbc:3.6.3.33"/>-->
+      <item url="file://$APPLICATION_CONFIG_DIR$/jdbc-drivers/gbase8s/3.6.3.33/com/gbasedbt/jdbc/3.6.3.33/jdbc-3.6.3.33.jar"/>
+    </version>
+    <version version="3.5.1.32">
+      <!--      <item type="maven" url="com.gbasedbt:jdbc:3.5.1.32"/>-->
+      <item url="file://$APPLICATION_CONFIG_DIR$/jdbc-drivers/gbase8s/3.5.1.32/com/gbasedbt/jdbc/3.5.1.32/jdbc-3.5.1.32.jar"/>
+    </version>
+  </artifact>
+</artifacts>

@@ -58,6 +58,10 @@ changelog {
 }
 
 tasks {
+    buildSearchableOptions {
+        enabled = false
+    }
+
     publishPlugin {
         dependsOn(patchChangelog)
     }

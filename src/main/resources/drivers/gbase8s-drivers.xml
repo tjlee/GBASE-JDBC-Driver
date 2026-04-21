@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drivers>
+  <driver id="gbase8s" name="GBase 8s" dialect="Informix" driver-class="com.gbasedbt.jdbc.Driver">
+    <url-template name="default" template="jdbc:gbasedbt-sqli://{host::localhost}:{port::9088}/{database}:GBASEDBTSERVER={server:identifier}[\?&lt;&amp;,user={user},password={password},{:identifier}={:param}&gt;]"/>
+    <url-template name="default" template="jdbc:gbasedbt-sqli://{host::localhost}:{port::9088}/{database}[\?&lt;&amp;,user={user},password={password},{:identifier}={:param}&gt;]"/>
+    <option name="auto-sync" value="true"/>
+    <artifact id="gbase8s" rolling="true"/>
+  </driver>
+</drivers>
