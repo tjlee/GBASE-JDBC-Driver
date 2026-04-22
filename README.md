@@ -1,8 +1,8 @@
 # GBASE-JDBC-Driver
 
 ![Build](https://github.com/tjlee/GBASE-JDBC-Driver/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
+[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/31386)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/31386)
 
 <!-- Plugin description -->
 Bundles and automatically installs the **GBase 8s JDBC driver** into JetBrains DataGrip and other IntelliJ-based IDEs.
