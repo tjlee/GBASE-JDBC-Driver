@@ -13,3 +13,7 @@
 ## [1.0.1]
 ### Added
 - Proper IDE compatibility range 
+
+## [1.0.2]
+### Added
+- Proper LICENSE
